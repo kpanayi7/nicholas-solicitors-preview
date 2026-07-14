@@ -1,0 +1,212 @@
+[
+ {
+  "slug": "philip-philippou",
+  "name": "Philip Philippou",
+  "role": "Director (known as Partner)",
+  "img": "images/team-philip-philippou.jpg"
+ },
+ {
+  "slug": "iain-garfield",
+  "name": "Iain Garfield",
+  "role": "Director (known as Partner)",
+  "img": "images/team-iain-garfield.jpg"
+ },
+ {
+  "slug": "nick-nicholas",
+  "name": "Nick Nicholas",
+  "role": "Director (known as Partner)",
+  "img": "images/team-nick-nicholas.jpg"
+ },
+ {
+  "slug": "demetris-demetriou",
+  "name": "Demetris Demetriou",
+  "role": "Director (known as Partner)",
+  "img": "images/team-demetris-demetriou.jpg"
+ },
+ {
+  "slug": "matt-jackson",
+  "name": "Matt Jackson",
+  "role": "Director (known as Partner)",
+  "img": "images/team-matt-jackson.jpg"
+ },
+ {
+  "slug": "agne-ribinske",
+  "name": "Agne Ribinske",
+  "role": "Partner",
+  "img": "images/team-agne-ribinske.jpg"
+ },
+ {
+  "slug": "constantinos-kroustis",
+  "name": "Costas Kroustis",
+  "role": "Director (known as Partner)",
+  "img": "images/team-constantinos-kroustis.jpg"
+ },
+ {
+  "slug": "jack-haskew",
+  "name": "Jack Haskew",
+  "role": "Partner",
+  "img": "images/team-jack-haskew.jpg"
+ },
+ {
+  "slug": "kevin-goggin",
+  "name": "Kevin Goggin",
+  "role": "Partner",
+  "img": "images/team-kevin-goggin.jpg"
+ },
+ {
+  "slug": "marios-minaides",
+  "name": "Marios Minaides",
+  "role": "Director (known as Partner)",
+  "img": "images/team-marios-minaides.jpg"
+ },
+ {
+  "slug": "anna-rabin",
+  "name": "Anna Rabin",
+  "role": "Consultant",
+  "img": "images/team-anna-rabin.jpg"
+ },
+ {
+  "slug": "nick-rowe",
+  "name": "Nick Rowe",
+  "role": "Consultant",
+  "img": "images/team-nick-rowe.jpg"
+ },
+ {
+  "slug": "jonathan-ingram",
+  "name": "Jonathan Ingram",
+  "role": "Partner",
+  "img": "images/team-jonathan-ingram.jpg"
+ },
+ {
+  "slug": "david-conway",
+  "name": "David Conway",
+  "role": "Partner",
+  "img": "images/team-david-conway.jpg"
+ },
+ {
+  "slug": "simon-grant",
+  "name": "Simon Grant",
+  "role": "Senior Associate",
+  "img": "images/team-simon-grant.jpg"
+ },
+ {
+  "slug": "kathryn-johnston",
+  "name": "Kathryn Johnston",
+  "role": "Associate",
+  "img": "images/team-kathryn-johnston.jpg"
+ },
+ {
+  "slug": "kay-davison",
+  "name": "Kay Davison",
+  "role": "Associate",
+  "img": "images/team-kay-davison.jpg"
+ },
+ {
+  "slug": "habibur-rahman",
+  "name": "Habibur Rahman",
+  "role": "Associate",
+  "img": "images/team-habibur-rahman.jpg"
+ },
+ {
+  "slug": "hiba-bouhlani",
+  "name": "Hiba Bouhlani",
+  "role": "Associate",
+  "img": "images/team-hiba-bouhlani.jpg"
+ },
+ {
+  "slug": "jaina-parekh",
+  "name": "Jaina Parekh",
+  "role": "Associate (FCILEx)",
+  "img": "images/team-jaina-parekh.jpg"
+ },
+ {
+  "slug": "matt-franks",
+  "name": "Matt Franks",
+  "role": "Trainee Solicitor",
+  "img": "images/team-matt-franks.jpg"
+ },
+ {
+  "slug": "deolu-ibinayo",
+  "name": "Deolu Ibinayo",
+  "role": "Trainee Solicitor",
+  "img": "images/team-deolu-ibinayo.jpg"
+ },
+ {
+  "slug": "sophie-rabin",
+  "name": "Sophie Rabin",
+  "role": "Trainee Solicitor",
+  "img": "images/team-sophie-rabin.jpg"
+ },
+ {
+  "slug": "lucy-georgiou",
+  "name": "Lucy Georgiou",
+  "role": "Trainee Solicitor",
+  "img": "images/team-lucy-georgiou.jpg"
+ },
+ {
+  "slug": "dolcie-stylianou",
+  "name": "Dolcie Stylianou",
+  "role": "Paralegal",
+  "img": "images/team-dolcie-stylianou.jpg"
+ },
+ {
+  "slug": "gwen-philippou",
+  "name": "Gwen Philippou",
+  "role": "Practice Director",
+  "img": "images/team-gwen-philippou.jpg"
+ },
+ {
+  "slug": "kelly-butler",
+  "name": "Kelly Butler",
+  "role": "Assistant Practice Manager",
+  "img": "images/team-kelly-butler.jpg"
+ },
+ {
+  "slug": "ellen-fulbrook",
+  "name": "Ellen Fulbrook",
+  "role": "Support Team",
+  "img": "images/team-ellen-fulbrook.jpg"
+ },
+ {
+  "slug": "renata-hudakova",
+  "name": "Renata Hudakova",
+  "role": "Support Team",
+  "img": "images/team-renata-hudakova.jpg"
+ },
+ {
+  "slug": "haviva-simon",
+  "name": "Haviva Simon",
+  "role": "Support Team",
+  "img": "images/team-haviva-simon.jpg"
+ },
+ {
+  "slug": "amber-persue",
+  "name": "Amber Persue",
+  "role": "Support Team",
+  "img": "images/team-amber-persue.jpg"
+ },
+ {
+  "slug": "bertha-alvares",
+  "name": "Bertha Alvares",
+  "role": "Support Team",
+  "img": "images/team-bertha-alvares.jpg"
+ },
+ {
+  "slug": "siobhan-parish",
+  "name": "Siobhan Parish",
+  "role": "Support Team",
+  "img": "images/team-siobhan-parish.jpg"
+ },
+ {
+  "slug": "katie-etherington",
+  "name": "Katie Etherington",
+  "role": "Support Team",
+  "img": "images/team-katie-etherington.jpg"
+ },
+ {
+  "slug": "muhammed-hoque",
+  "name": "Muhammed Hoque",
+  "role": "Accounts Officer",
+  "img": "images/team-muhammed-hoque.jpg"
+ }
+]
